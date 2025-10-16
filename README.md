@@ -355,7 +355,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Gaurav** - [@gauravxtech](https://github.com/gauravxtech)
+**Gaurav Kumar Singh** - [@gauravxtech](https://github.com/gauravxtech)
 
 ---
 
